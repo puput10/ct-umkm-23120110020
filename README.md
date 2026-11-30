@@ -1,4 +1,4 @@
-# `<isi: nama UMKM>`: `<isi: judul singkat solusi, misalnya "Tiket Servis Digital">`
+# Toko Oleh-Oleh Nusantara: Katalog dan Perencanaan Bagasi
 
 > [!IMPORTANT]
 > **Isi saat kickoff, lalu jadikan commit pertama kamu.** Bagian yang wajib terisi di commit pertama: **1. Identitas**, **2. Kasus**, dan **3. Data lapangan** (kolom "Rencana" saja). Hapus setiap teks `<isi: ...>` seutuhnya (termasuk tanda `< >`), lalu tulis isianmu sendiri di tempatnya. Bagian lain diisi bertahap sesuai minggu di **Timeline**.
@@ -11,9 +11,9 @@ Repo ini harus **Public** dengan nama `ct-umkm-<NIM>`, supaya dosen bisa membuka
 
 | | |
 |---|---|
-| NIM | `<isi: NIM>` |
-| Nama panggilan (opsional) | `<isi: boleh dikosongkan>` |
-| Repo | `https://github.com/<isi: username>/ct-umkm-<isi: NIM>` |
+| NIM | 23120110020 |
+| Nama panggilan (opsional) | putri|
+| Repo | https://github.com puput10/ct-umkm-23120110020 |
 
 ## 2. Kasus
 
@@ -21,24 +21,24 @@ Salin dari bank studi kasus, lalu tulis ulang masalahnya dengan kalimatmu sendir
 
 | | |
 |---|---|
-| Nomor kasus | `<isi: nomor>` |
-| Jenis UMKM | `<isi: jenis UMKM dari bank kasus>` |
-| Kelompok kasus | `<isi: misalnya Antrean & status order>` |
-| Masalah utama (bank kasus) | `<isi: salin persis>` |
-| Masalah utama (kalimatku) | `<isi: satu kalimat yang menyebut siapa yang rugi dan kapan masalah itu terjadi>` |
-| Tantangan Bonus | `<isi: salin dari bank kasus>` |
+| Nomor kasus | 71 |
+| Jenis UMKM |  Toko oleh-oleh khas daerah |
+| Kelompok kasus | Katalog & pencarian |
+| Masalah utama (bank kasus) | Wisatawan menanyakan oleh-oleh yang tahan lama dan muat di bagasi, penjual menjawab satu per satu dan sering keliru soal berat |
+| Masalah utama (kalimatku) | Wisatawan kesulitan memilih oleh-oleh yang tahan lama dan sesuai kapasitas bagasi, sedangkan penjual kehilangan waktu karena harus menjelaskan produk satu per satu dan berisiko salah memberikan informasi berat. |
+| Tantangan Bonus | Pembagian barang ke beberapa dus dengan berat maksimal per dus (bin packing greedy) |
 
 ## 3. Data lapangan: rencana dan realisasi
 
 Pilih satu jalur: **minimal 3 narasumber** atau **minimal 20 data transaksi**. Detail dan contoh ada di [`docs/01-data-lapangan.md`](docs/01-data-lapangan.md).
 
-Jalur yang saya pilih: `<isi: narasumber / transaksi>`
+Jalur yang saya pilih: narasumber
 
 | Kode | Siapa (peran, tanpa nama) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
 |---|---|---|---|---|
-| N1 | `<isi: misalnya pemilik usaha laundry dekat kampus>` | `<isi: UMKM sejenis kasus saya>` | `<isi: tatap muka, PTS−4>` | `<isi: belum / selesai, lihat docs/01>` |
-| N2 | `<isi: peran>` | `<isi: hubungan>` | `<isi: rencana>` | `<isi: realisasi>` |
-| N3 | `<isi: peran>` | `<isi: hubungan>` | `<isi: rencana>` | `<isi: realisasi>` |
+| N1 | Pemilik atau penjual toko oleh-oleh | Mengetahui harga, berat, dan masa simpan produk |  Wawancara langsung, minggu pengumpulan data sesuai Timeline | Belum dilakukan |
+| N2 | Pegawai atau penjaga toko oleh-oleh | Mengetahui proses menjelaskan produk dan melayani pembeli | Wawancara langsung, minggu pengumpulan data sesuai Timeline  | Belum dilakukan |
+| N3 | Wisatawan atau pembeli oleh-oleh | Mengalami proses memilih produk berdasarkan harga, masa simpan, dan berat bagasi |  Wawancara langsung, minggu pengumpulan data sesuai Timeline | Belum dilakukan |
 
 Kalau memilih jalur transaksi, isi satu baris saja: kode `T`, sumber catatan (misalnya buku nota pemilik), rencana pengambilan, realisasi.
 
