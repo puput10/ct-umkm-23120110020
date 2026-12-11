@@ -297,7 +297,7 @@ Input yang dicoba:
 - kodeKeranjang = KRG001
 
 | Langkah | Jumlah | TotalHarga	 | TotalBeratGram |
-|---|---|---|
+
 
 | Mulai | 2	 | 0 |  0 |
 | Ambil harga produk | 2 | 15.000 × 2 |  0 |
