@@ -96,9 +96,9 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Kode | Fitur Wajib (sama dengan README bagian 5) |
 |---|---|
-| FW1 | `<isi>` |
-| FW2 | `<isi>` |
-| FW3 | `<isi>` |
+| FW1 | Katalog produk oleh-oleh yang menampilkan nama, harga, berat, dan masa simpan. |
+| FW2 | Pencarian dan filter produk berdasarkan harga serta masa simpan. |
+| FW3 | Keranjang belanja yang menghitung total harga dan berat serta memberikan peringatan jika berat melebihi batas bagasi. |
 
 ### 5.2 Pohon masalah
 
@@ -106,25 +106,39 @@ Ganti label di bawah ini. Tambah node sesuai kebutuhan; jumlah di kerangka ini a
 
 ```mermaid
 flowchart TD
-    R["isi: masalah utama dengan kalimatmu"]
-    R --> A["1. isi"]
-    R --> B["2. isi"]
-    R --> C["3. isi"]
-    A --> A1["1.1 isi"]
-    A --> A2["1.2 isi"]
-    A1 --> A11["1.1.1 isi"]
-    B --> B1["2.1 isi"]
-    B --> B2["2.2 isi"]
-    B1 --> B11["2.1.1 isi"]
-    C --> C1["3.1 isi"]
-    C --> C2["3.2 isi"]
-    C1 --> C11["3.1.1 isi"]
-```
+    R["Wisatawan kesulitan memilih oleh-oleh yang tahan lama dan sesuai kapasitas bagasi, sedangkan penjual kehilangan waktu saat melayani pertanyaan produk satu per satu"]
 
+    R --> A["1. Informasi produk belum mudah diketahui"]
+    R --> B["2. Wisatawan kesulitan mencari produk yang sesuai"]
+    R --> C["3. Wisatawan kesulitan memperkirakan berat belanjaan"]
+
+    A --> A1["1.1 Mengetahui harga setiap produk"]
+    A --> A2["1.2 Mengetahui ketahanan produk"]
+    A1 --> A11["1.1.1 Menampilkan nama, harga, dan berat produk dalam katalog (FW1)"]
+    A2 --> A21["1.2.1 Menampilkan informasi masa simpan produk (FW1)"]
+
+    B --> B1["2.1 Membandingkan harga produk"]
+    B --> B2["2.2 Memilih produk yang tahan lama"]
+    B1 --> B11["2.1.1 Menyaring produk berdasarkan harga (FW2)"]
+    B2 --> B21["2.2.1 Menyaring produk berdasarkan masa simpan (FW2)"]
+
+    C --> C1["3.1 Menghitung berat barang belanjaan"]
+    C --> C2["3.2 Memastikan barang sesuai kapasitas bagasi"]
+    C1 --> C11["3.1.1 Menghitung total harga dan berat dalam keranjang (FW3)"]
+    C2 --> C21["3.2.1 Memberikan peringatan jika berat melebihi batas bagasi (FW3)"]
+
+    classDef fw fill:#e6f4ea,stroke:#1e7d32,color:#000
+    class A11,A21,B11,B21,C11,C21 fw
+
+```
 ### 5.3 Bukti setiap cabang tingkat 1
 
 | Cabang tingkat 1 | Bukti dari `01` |
 |---|---|
-| 1. `<isi>` | `<isi: kode N atau T, dan kejadiannya>` |
-| 2. `<isi>` | `<isi>` |
-| 3. `<isi>` | `<isi>` |
+| 1. Informasi produk belum mudah diketahui | N1: Pemilik toko menjelaskan bahwa wisatawan sering menanyakan harga, berat, dan masa kedaluwarsa produk. |
+| 2. Wisatawan kesulitan mencari produk yang sesuai | N2: Pegawai menjelaskan bahwa pembeli sering membandingkan beberapa produk dan harus mendapatkan penjelasan satu per satu. N3: Wisatawan ingin membandingkan harga, berat, dan masa tahan produk.|
+| 3. Wisatawan kesulitan memperkirakan berat belanjaan | N1: Pemilik toko menjelaskan bahwa pembeli perlu menghitung total berat beberapa barang. N3: Wisatawan mengalami kesulitan memperkirakan total berat belanjaan. |
+
+
+
+
