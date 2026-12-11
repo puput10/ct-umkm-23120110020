@@ -139,11 +139,11 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 ### 5.1 Jalur yang dipilih
 
-`<isi: A (narasumber) atau B (transaksi)>`
+A (narasumber - simulasi )
 
 ### 5.2 Sumber dan izin
 
-`<isi: dari mana data didapat, kapan secara relatif (misalnya PTS−4), bagaimana caranya, izin yang diberikan>`
+Data disusun sebagai simulasi pembelajaran berdasarkan kasus nomor 71 dari bank kasus mata kuliah Computational Thinking. Data bukan hasil wawancara langsung maupun transaksi nyata. Penggunaan data simulasi mengikuti izin/arahan dosen. Tidak menggunakan nama lengkap, nomor telepon, alamat pribadi, atau identitas orang nyata.
 
 ### 5.3A Narasumber (hapus bagian ini kalau memakai Jalur B)
 
@@ -151,58 +151,58 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | | |
 |---|---|
-| Peran | `<isi: misalnya pemilik, karyawan, pelanggan tetap>` |
-| Hubungan dengan kasus | `<isi: jenis usahanya dan kenapa relevan dengan kasusmu>` |
-| Cara dan lama | `<isi: tatap muka / telepon / chat, berapa menit>` |
-| Izin | `<isi: ya (lisan) / ya (tertulis di chat)>` |
+| Peran | Pemilik toko oleh-oleh |
+| Hubungan dengan kasus | Mengelola penjualan dan informasi produk oleh-oleh |
+| Cara dan lama | Simulasi wawancara, 10 menit |
+| Izin | Data simulasi, bukan persetujuan narasumber nyata |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | Produk apa yang biasanya ditanyakan wisatawan? | Wisatawan sering menanyakan makanan khas, camilan, dan kerajinan daerah. |
+| 2 | Informasi apa yang paling sering ditanyakan? | Harga, berat produk, dan masa kedaluwarsa.|
+| 3 |Apa yang terjadi ketika pembeli menanyakan banyak produk? | Penjual harus menjelaskan produk satu per satu |
+| 4 |Bagaimana informasi berat produk diberikan? | Informasi berat dilihat dari kemasan atau catatan produk jika tersedia. |
+| 5 | Apa kesulitan ketika pembeli membawa barang dengan bagasi terbatas? | Pembeli perlu menghitung total berat beberapa barang sebelum membeli. |
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "Pembeli biasanya ingin tahu berat dan masa tahan produk sebelum memutuskan membeli."
 
 #### N2
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | Pegawai toko |
+| Hubungan dengan kasus | Membantu melayani pembeli dan menjelaskan produk |
+| Cara dan lama | Simulasi wawancara, 10 menit|
+| Izin | Data simulasi, bukan persetujuan narasumber nyata |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | 	Pertanyaan apa yang sering disampaikan pembeli? | Pembeli sering menanyakan harga dan ukuran kemasan. |
+| 2 | Bagaimana cara mencari informasi produk? | 	Pegawai melihat label kemasan atau daftar harga. |
+| 3 | Apa yang terjadi ketika pembeli membandingkan banyak produk? | Pegawai harus menjelaskan beberapa produk secara bergantian. |
+| 4 | 	Apakah berat setiap produk sama? | Tidak, berat berbeda sesuai jenis dan ukuran kemasan. |
+| 5 | Apa kesulitan saat pembeli ingin membeli banyak barang? | Pegawai perlu membantu memperkirakan total berat belanjaan.|
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "Kalau pembeli membandingkan banyak barang, kami harus menjelaskan satu per satu."
 
 #### N3
 
 | | |
 |---|---|
-| Peran | `<isi>` |
-| Hubungan dengan kasus | `<isi>` |
-| Cara dan lama | `<isi>` |
-| Izin | `<isi>` |
+| Peran | Wisatawan/pembeli |
+| Hubungan dengan kasus | Calon pembeli oleh-oleh untuk dibawa pulang |
+| Cara dan lama | 	Simulasi wawancara, 10 menit |
+| Izin | Data simulasi, bukan persetujuan narasumber nyata |
 
 | No | Pertanyaan | Jawaban ringkas |
 |---|---|---|
-| 1 | `<isi>` | `<isi>` |
-| 2 | `<isi>` | `<isi>` |
-| 3 | `<isi>` | `<isi>` |
-| 4 | `<isi>` | `<isi>` |
-| 5 | `<isi>` | `<isi>` |
+| 1 | Informasi apa yang dicari sebelum membeli oleh-oleh? | Saya ingin mengetahui harga, berat, dan masa tahan produk. |
+| 2 | Mengapa masa tahan produk penting? | 	Karena oleh-oleh akan dibawa dalam perjalanan. |
+| 3 | Apa yang dilakukan ketika tidak mengetahui berat produk? | Saya perlu bertanya kepada penjual. |
+| 4 | Apa kesulitan ketika membeli beberapa jenis oleh-oleh? | Saya kesulitan memperkirakan total berat belanjaan.|
+| 5 | Bagaimana menentukan produk yang akan dibeli? | Saya membandingkan harga, berat, dan masa tahan produk. |
 
-Kutipan langsung: "`<isi>`"
+Kutipan langsung: "Saya ingin memilih oleh-oleh yang tahan lama dan tidak terlalu berat untuk dibawa."
 
 ### 5.3B Transaksi (hapus bagian ini kalau memakai Jalur A)
 
@@ -235,6 +235,8 @@ Ganti judul kolom sesuai kasusmu. Minimal 5 kolom; tambah kolom kalau perlu.
 
 | Kode | Temuan | Bukti |
 |---|---|---|
-| TA1 | `<isi>` | `<isi: kode N atau T>` |
-| TA2 | `<isi>` | `<isi>` |
-| TA3 | `<isi>` | `<isi>` |
+| TA1 | Pembeli membutuhkan informasi harga, berat, dan masa tahan produk sebelum membeli. | N1, N3 |
+| TA2 | Penjual atau pegawai perlu menjelaskan informasi produk satu per satu kepada pembeli. | N1, N2 |
+| TA3 | Pembeli mengalami kesulitan memperkirakan total berat ketika membeli beberapa produk. | N2, N3 |
+
+Catatan: "Ketiga temuan di atas merupakan hasil analisis dari jawaban simulasi untuk latihan, bukan hasil pengumpulan data lapangan".
