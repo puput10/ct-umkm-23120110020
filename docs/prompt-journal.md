@@ -155,21 +155,107 @@ Salin blok di bawah ini untuk setiap entri. Nomori berurutan (J01, J02, dan sete
 
 #### J01 · `<isi: judul singkat>`
 
-**Tanggal:** `<isi>`, minggu `<isi: misalnya PTS−4>`
+**Tanggal:** 11 Desember 2026, minggu PTS
 
-**Tujuan:** `<isi: apa yang ingin kamu dapatkan dan untuk file mana>`
+**Tujuan:** Menentukan kasus UMKM yang akan digunakan sebagai proyek Computational Thinking dan merumuskan masalahnya untuk README.md.
 
 **Prompt:**
 
-> (tool AI: `<isi>`) `<isi: salin persis>`
+(tool AI: ChatGPT) Bantu saya menentukan cara mengerjakan proyek UMKM. Saya memilih kasus toko oleh-oleh khas daerah. Wisatawan menanyakan oleh-oleh yang tahan lama dan muat di bagasi, penjual menjawab satu per satu dan sering keliru soal berat.
 
-**Ringkasan jawaban AI:** `<isi: maksimal 5 kalimat>`
+**Ringkasan jawaban AI:** AI membantu merumuskan nama aplikasi Toko Oleh-Oleh Nusantara dan menjelaskan masalah utama, yaitu kesulitan wisatawan memilih produk berdasarkan masa tahan dan berat bagasi.
 
-**Penilaian saya:** `<isi: benar / salah / kurang>`
+**Penilaian saya:** benar
 
-**Koreksi & alasan:** `<isi: jawaban yang benar, bukti pemeriksaan, dan file atau commit tempat koreksi dipakai>`
+**Koreksi & alasan:** Rumusan masalah diperiksa kembali dengan mencocokkan kasus nomor 71 pada bank kasus. Saya menggunakan rumusan masalah tersebut di README.md bagian identitas kasus.
 
-**Pilar CT:** `<isi: Decomposition / Pattern Recognition / Abstraction / Algorithm Design / Evaluation>`
+**Pilar CT:** Decomposition
+
+## J02 · Menentukan data yang dibutuhkan
+
+**Tanggal:** 11 Desember 2026, minggu PTS
+
+**Tujuan:** Menentukan jenis data yang diperlukan untuk dokumen docs/01-data-lapangan.md.
+
+**Prompt:**
+
+(tool AI: ChatGPT) Tolong bantu saya mengisi bagian data lapangan untuk kasus toko oleh-oleh khas daerah. Apa saja data yang harus dimasukkan?
+
+**Ringkasan jawaban AI:** AI menyarankan data berupa nama produk, harga, berat produk, dan masa tahan produk. AI juga menjelaskan pilihan jalur wawancara atau transaksi.
+
+**Penilaian saya:** kurang
+
+**Koreksi & alasan:** Jawaban AI belum menjelaskan dengan tegas bahwa Jalur A dan Jalur B merupakan pilihan alternatif, bukan dua bukti yang harus dicampur. Saya memeriksa kembali ketentuan pada template docs/01-data-lapangan.md. Saya memilih satu jalur saja dan menghapus bagian jalur yang tidak digunakan.
+
+Bukti pemeriksaan: Saya memeriksa bagian 5.3A dan 5.3B pada template. Bagian 5.3B secara jelas menyebutkan untuk dihapus jika menggunakan Jalur A.
+
+Koreksi digunakan pada: docs/01-data-lapangan.md.
+
+**Pilar CT:** Evaluation
+
+### J03 · Membuat contoh data transaksi
+
+**Tanggal:** 11 Desember 2026, minggu PTS
+
+**Tujuan:** Membuat contoh tabel transaksi untuk membantu mengisi dokumen docs/01-data-lapangan.md.
+
+**Prompt:**
+
+(tool AI: ChatGPT) Tolong bantu isi contoh tabel transaksi 20 baris untuk kasus toko oleh-oleh khas daerah.
+
+**Ringkasan jawaban AI:** AI memberikan 20 baris contoh transaksi yang berisi hari, produk, jumlah, harga, dan berat total.
+
+**Penilaian saya:** kurang
+
+**Koreksi & alasan:** Judul kolom harga pada jawaban AI belum menjelaskan apakah angka merupakan harga satuan atau total transaksi. Saya memperjelas judul kolom menjadi "Total harga transaksi (Rp)" agar pembaca tidak salah memahami angka. Saya juga memberi keterangan bahwa seluruh angka adalah data simulasi, bukan transaksi nyata.
+
+Bukti pemeriksaan: Saya memeriksa kembali baris T01 pada tabel. Jumlah pembelian adalah 2 dan angka harga yang dicantumkan Rp30.000. Tanpa penjelasan, pembaca tidak mengetahui apakah Rp30.000 merupakan harga satuan atau total transaksi.
+
+Koreksi digunakan pada: docs/01-data-lapangan.md.
+
+**Pilar CT:** Abstraction
+
+### J04 · Memeriksa pilihan jalur data
+
+**Tanggal:** 11 Desember 2026, minggu PTS
+
+**Tujuan:** Memastikan pilihan jalur pengumpulan data sesuai dengan isi dokumen proyek.
+
+**Prompt:**
+
+(tool AI: ChatGPT) Saya menggunakan contoh tabel transaksi 20 baris. Bagian wawancara masih perlu diisi atau dihapus?
+
+**Ringkasan jawaban AI:** AI menjelaskan bahwa jika menggunakan Jalur B berupa 20 transaksi, bagian wawancara Jalur A perlu dihapus agar tidak mencampurkan dua jalur.
+
+**Penilaian saya:** benar
+
+**Koreksi & alasan:** Saya mencocokkan jawaban AI dengan keterangan pada template 5.3A dan 5.3B. Jika memilih Jalur B, bagian wawancara tidak digunakan. Saya menerapkan pilihan tersebut pada docs/01-data-lapangan.md.
+
+Bukti pemeriksaan: Saya memeriksa judul bagian 5.3A dan 5.3B pada template. Bagian 5.3B menyatakan bahwa bagian tersebut dihapus jika memakai Jalur A.
+
+Koreksi digunakan pada: docs/01-data-lapangan.md.
+
+**Pilar CT: Evaluation**
+
+### J05 · Menyusun pola dari data produk
+
+**Tanggal:** 11 Desember 2026, minggu PTS
+
+**Tujuan:** Menentukan pola informasi produk yang perlu diperhatikan untuk dokumen docs/03-pattern-abstraction.md.
+
+**Prompt:**
+
+(tool AI: ChatGPT) Dari kasus toko oleh-oleh khas daerah, bantu saya menentukan pola yang dapat digunakan untuk memilih produk berdasarkan harga, berat, dan masa tahan.
+
+**Ringkasan jawaban AI:** AI menyarankan pola bahwa wisatawan mempertimbangkan harga, berat produk, dan masa tahan sebelum membeli. Informasi tersebut dapat digunakan sebagai dasar fitur pencarian dan penyaringan produk.
+
+**Penilaian saya:** benar
+
+**Koreksi & alasan:** Saya mencocokkan pola tersebut dengan atribut yang direncanakan dalam data produk, yaitu nama produk, harga, berat, dan masa tahan. Pola ini digunakan sebagai rancangan awal dan perlu diperiksa kembali terhadap data pada dokumen docs/01-data-lapangan.md.
+
+Koreksi digunakan pada: docs/03-pattern-abstraction.md.
+
+**Pilar CT:** Pattern Recognition
 
 ### Fase PAS
 
