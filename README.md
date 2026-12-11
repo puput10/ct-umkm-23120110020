@@ -13,7 +13,7 @@ Repo ini harus **Public** dengan nama `ct-umkm-<NIM>`, supaya dosen bisa membuka
 |---|---|
 | NIM | 23120110020 |
 | Nama panggilan (opsional) | putri|
-| Repo | https://github.com puput10/ct-umkm-23120110020 |
+| Repo | https://github.com/puput10/ct-umkm-23120110020.git |
 
 ## 2. Kasus
 
