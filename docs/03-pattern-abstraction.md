@@ -128,9 +128,9 @@ Semua yang ada di bawah judul ini adalah isianmu, dan hanya bagian ini yang dipe
 
 | Kode | Pola | Hitungan ("x dari y") | Bukti | Akibat untuk desain |
 |---|---|---|---|---|
-| P1 | `<isi>` | `<isi>` | `<isi: kode N atau T>` | `<isi: FW, atribut, atau aturan>` |
-| P2 | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| P3 | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
+| P1 | Wisatawan membutuhkan informasi harga, berat, dan masa simpan produk sebelum membeli oleh-oleh. | 3 dari 3 narasumber menyebutkan kebutuhan informasi produk tersebut. | N1 Q2, N2 Q1 dan Q4, N3 Q1 | Aplikasi menyediakan katalog produk berisi nama, harga, berat, dan masa simpan (FW1). |
+| P2 | Penjual atau pegawai perlu menjelaskan produk satu per satu ketika pembeli membandingkan beberapa produk. |2 dari 3 narasumber menyebutkan proses penjelasan produk satu per satu. | N1 Q3, N2 Q3 |Aplikasi menyediakan pencarian dan filter harga serta masa simpan agar pembeli lebih mudah membandingkan produk (FW2).|
+| P3 | Pembeli mengalami kesulitan memperkirakan total berat oleh-oleh yang akan dibawa. |3 dari 3 narasumber menyebutkan kebutuhan memperkirakan berat barang belanjaan. | N1 Q5, N2 Q5, N3 Q3 dan Q4 | Aplikasi menyediakan keranjang yang menghitung total harga dan berat serta memberi peringatan jika melebihi kapasitas bagasi (FW3). |
 
 ### 5.2 Model data
 
@@ -138,34 +138,54 @@ Diagram (dianjurkan). Ganti nama entitas dan atribut:
 
 ```mermaid
 erDiagram
-    ENTITAS_A ||--o{ ENTITAS_B : "isi hubungan"
-    ENTITAS_A {
-        string kodeA PK
-        string atribut2
-        int atribut3
+    PRODUK ||--o{ ITEM_KERANJANG : "dipilih dalam"
+    KERANJANG ||--|{ ITEM_KERANJANG : "memiliki"
+
+    PRODUK {
+        string kodeProduk PK
+        string namaProduk
+        int harga
+        int beratGram
+        int masaSimpanHari
     }
-    ENTITAS_B {
-        string kodeB PK
-        string kodeA
-        date atribut3
+
+    KERANJANG {
+        string kodeKeranjang PK
+        int kapasitasBagasiGram
+        int totalHarga
+        int totalBeratGram
+    }
+
+    ITEM_KERANJANG {
+        string kodeItem PK
+        string kodeProduk
+        string kodeKeranjang
+        int jumlah
     }
 ```
 
-Hubungan antarentitas (satu kalimat): `<isi>`
+Hubungan antarentitas (satu kalimat): Satu keranjang dapat memiliki banyak item keranjang, dan setiap item keranjang mengacu pada satu produk. Satu produk juga dapat dipilih dalam banyak item keranjang.
 
 | Entitas | Atribut | Tipe | Contoh nilai | Dipakai oleh |
 |---|---|---|---|---|
-| `<isi>` | `<isi>` (PK) | `<isi>` | `<isi>` | `<isi: FW, Bonus, atau pola>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` (PK) | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` | `<isi>` | `<isi>` | `<isi>` |
+| PRODUK | kodeProduk (PK) | Teks| PRD001 | FW1, FW2 |
+| PRODUK | namaProduk | Teks | 	Keripik Pisang | FW1 |
+| PRODUK | harga | Angka | 15000 | FW1, FW2, FW3 |
+| PRODUK | 	beratGram |  Angka  | 200 | FW1, FW3 |
+| PRODUK | masaSimpanHari | Angka| 30 |	FW1, FW2 |
+| KERANJANG | kodeKeranjang (PK) | Teks| KRG001 | FW3 |
+| KERANJANG | kapasitasBagasiGram | Angka | 5000 | FW3 |
+| KERANJANG | totalHarga | Angka	| 30000 | FW3 |
+| KERANJANG | totalBeratGram | Angka | 400 | FW3 |
+| ITEM_KERANJANG | kodeItem (PK) | Teks | ITM001 | FW3 |
+| ITEM_KERANJANG | kodeProduk | Teks | PRD001 | FW3 |
+| ITEM_KERANJANG | kodeKeranjang | Teks | KRG001 | FW3 |
+| ITEM_KERANJANG | jumlah | Angka | 2 | FW3 |
 
 ### 5.3 Yang sengaja diabaikan
 
 | Hal | Alasan (tunjuk data, pola, atau FW) |
 |---|---|
-| `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` |
-| `<isi>` | `<isi>` |
+| Nama dan nomor telepon pribadi pembeli | Tidak dibutuhkan oleh FW1, FW2, atau FW3. Aplikasi hanya berfokus pada katalog dan perhitungan bagasi.` |
+| Alamat rumah wisatawan | Tidak berpengaruh terhadap pemilihan produk maupun perhitungan berat keranjang. Informasi tersebut tidak dibutuhkan oleh ketiga fitur wajib. |
+| Riwayat pembelian setiap pelanggan | Tidak ada fitur wajib yang membutuhkan riwayat pembelian. P3 hanya membutuhkan jumlah produk dalam keranjang saat ini. |
