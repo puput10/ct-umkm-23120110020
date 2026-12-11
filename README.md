@@ -36,9 +36,9 @@ Jalur yang saya pilih: narasumber
 
 | Kode | Siapa (peran, tanpa nama) | Hubungan dengan kasus | Rencana (cara, minggu) | Realisasi |
 |---|---|---|---|---|
-| N1 | Pemilik atau penjual toko oleh-oleh | Mengetahui harga, berat, dan masa simpan produk |  Wawancara langsung, minggu pengumpulan data sesuai Timeline | Belum dilakukan |
-| N2 | Pegawai atau penjaga toko oleh-oleh | Mengetahui proses menjelaskan produk dan melayani pembeli | Wawancara langsung, minggu pengumpulan data sesuai Timeline  | Belum dilakukan |
-| N3 | Wisatawan atau pembeli oleh-oleh | Mengalami proses memilih produk berdasarkan harga, masa simpan, dan berat bagasi |  Wawancara langsung, minggu pengumpulan data sesuai Timeline | Belum dilakukan |
+| N1 | Pemilik atau penjual toko oleh-oleh | Mengetahui harga, berat, dan masa simpan produk |  Wawancara simulasi sesuai Timeline | Simulasi disusun |
+| N2 | Pegawai atau penjaga toko oleh-oleh | Mengetahui proses menjelaskan produk dan melayani pembeli | Wawancara simulasi sesuai Timeline  | Simulasi disusun |
+| N3 | Wisatawan atau pembeli oleh-oleh | Mengalami proses memilih produk berdasarkan harga, masa simpan, dan berat bagasi |  Wawancara simulasi sesuai Timeline  | Simulasi disusun |
 
 Kalau memilih jalur transaksi, isi satu baris saja: kode `T`, sumber catatan (misalnya buku nota pemilik), rencana pengambilan, realisasi.
 
